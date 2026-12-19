@@ -23,3 +23,10 @@ public:
         return "unable to allocate a parking spot!!!";
     }
 };
+
+class ParkingSessionNotFoundException : public exception {
+public:
+    virtual const char* what() const noexcept override {
+        return "ParkingSession is not found!!!";
+    }
+};

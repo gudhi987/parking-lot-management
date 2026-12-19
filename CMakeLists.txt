@@ -17,6 +17,8 @@ add_library(parking_core STATIC
 
     src/parking/repositories/ParkingSessionRepository.cpp
     src/parking/repositories/VehicleRepository.cpp
+    src/parking/domain/HourlyPricingStrategy.cpp
+    src/parking/services/ParkingFeeCalculationService.cpp
 )
 
 target_include_directories(parking_core
